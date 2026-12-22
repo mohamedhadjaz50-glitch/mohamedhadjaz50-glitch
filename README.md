@@ -1,35 +1,45 @@
-Hi, I'm Mohamed Hadjaz.
-I'm a Web Developer student
-I build modern, responsive and beautiful websites. I'm passionate about technology and learning new things.
+# Hi, I'm Mohamed Hadjaz 👋
 
-HTML
-CSS
-JavaScript
-Let's build something amazing.
-Explore my work and get in touch.
+*Web Developer Student*
 
-About Me
+I build modern, responsive and beautiful websites.
+I'm passionate about technology and learning new things.
 
-I'm Mohamed, an aspiring web developer who enjoys creating websites and developing my programming skills.
+---
 
-My Skills
-HTML5
+## 🙋‍♂️ About Me
 
-CSS3
+I'm an aspiring web developer who enjoys creating websites
+and developing my programming skills.
 
-JavaScript
+---
 
-Git & GitHub
+## 🛠️ My Skills
 
-My Projects
-Personal Portfolio
-A responsive portfolio website built with HTML, CSS and JavaScript.
+![HTML5]
+![CSS3]
+![JavaScript]
+![Git]
+![GitHub]
 
-Coming Soon
-More exciting projects are on the way.
+---
 
-Contact Me
+## 🚀 My Projects
+
+| Project | Description |
+|---|---|
+| *Personal Portfolio* | A responsive website built with HTML, CSS and JavaScript |
+| *Coming Soon* | More exciting projects are on the way |
+
+---
+
+## 📫 Contact Me
+
 Have a project in mind? Let's connect!
+
+- 📧 Email: mohamedhadjaz50@gmail.com
+- 💻 GitHub: [mohamedhadjaz50-glitch](https://github.com/mohamedhadjaz50-glitch)
+
 
 Email:mohamedhadjaz50@gmail.com
 facebook:mohammed hadjaz
