@@ -9,6 +9,7 @@ Let's build something amazing.
 Explore my work and get in touch.
 
 About Me
+
 I'm Mohamed, an aspiring web developer who enjoys creating websites and developing my programming skills.
 
 My Skills
